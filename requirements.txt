@@ -1,0 +1,8 @@
+watchdog
+sentence-transformers
+faiss-cpu
+numpy
+pandas
+PyMuPDF
+python-docx
+langdetect

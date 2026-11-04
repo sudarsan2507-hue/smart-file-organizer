@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+.semantic_index/
+learning_memory.json
