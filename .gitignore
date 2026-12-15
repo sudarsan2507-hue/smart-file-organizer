@@ -2,3 +2,12 @@ __pycache__/
 *.pyc
 .semantic_index/
 learning_memory.json
+
+# virtual environments and editor/OS files
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
