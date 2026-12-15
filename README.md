@@ -55,6 +55,20 @@ Organized files end up in category folders inside the watched folder:
   .semantic_index/ FAISS index and metadata
 ```
 
+## Running the test scripts
+
+The `test_*.py` files are plain scripts, not a pytest suite. Run them from the repository root:
+
+```bash
+python test_learning.py          # corrections and keyword boosts
+python test_metadata.py          # metadata extraction
+python test_semantic_search.py   # FAISS index and search
+python test_summary.py           # summaries (needs Ollama running)
+```
+
+`test_reader.py` and `test_pipeline.py` read a `test.txt` from the folder you run them in, so
+put a sample text file there first.
+
 ## Project layout
 
 | Path | What it holds |
